@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worker Dashboard | ServiceHub</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .profile-header {
+            background: var(--bg-secondary);
+            padding: 3rem 0;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 2rem;
+        }
+
+        .profile-grid {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 2rem;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 99px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .status-available {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .job-meta {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-top: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .profile-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">ServiceHub</a>
+                <ul class="nav-links">
+                    <li><a href="worker.html">My Dashboard</a></li>
+                    <li><a href="#">Earnings</a></li>
+                    <li><a href="index.html">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="profile-header">
+        <div class="container profile-grid animate-fade">
+            <div class="card" style="text-align: center;">
+                <div
+                    style="width: 100px; height: 100px; background: #e2e8f0; border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: var(--text-secondary);">
+                    AK</div>
+                <h2 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Ali Khan</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 1rem;">Electrician</p>
+                <span class="status-badge status-available">Available Now</span>
+            </div>
+            <div style="display: flex; flex-direction: column; justify-content: center;">
+                <h1 style="font-size: 2rem; margin-bottom: 1rem;">Welcome back, Ali!</h1>
+                <div style="display: flex; gap: 2rem;">
+                    <div>
+                        <p
+                            style="color: var(--text-secondary); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em;">
+                            Experience</p>
+                        <p style="font-weight: 600; font-size: 1.1rem;">3 Years</p>
+                    </div>
+                    <div>
+                        <p
+                            style="color: var(--text-secondary); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em;">
+                            Rating</p>
+                        <p style="font-weight: 600; font-size: 1.1rem;">⭐ 4.8 (24 Reviews)</p>
+                    </div>
+                    <div>
+                        <p
+                            style="color: var(--text-secondary); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em;">
+                            Location</p>
+                        <p style="font-weight: 600; font-size: 1.1rem;">Islamabad</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="container">
+        <h2 style="margin-bottom: 1.5rem; font-size: 1.5rem;">New Job Requests</h2>
+        <div class="grid animate-fade">
+            <!-- Job Request 1 -->
+            <div class="card glass">
+                <div
+                    style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+                    <h3 style="font-size: 1.1rem;">Kitchen Wiring Repair</h3>
+                    <span style="font-weight: 700; color: var(--accent-blue);">Rs. 1500</span>
+                </div>
+                <p style="font-size: 0.95rem; color: var(--text-primary);">Faulty socket and light flickering in the
+                    kitchen. Needs urgent fix.</p>
+                <div class="job-meta">
+                    <span>📍 E-7, Islamabad</span>
+                    <span style="margin: 0 0.5rem;">•</span>
+                    <span>Posted 10 mins ago</span>
+                </div>
+                <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                    <button class="btn btn-secondary" style="flex: 1;">Accept</button>
+                    <button class="btn"
+                        style="flex: 1; border: 1px solid var(--border-color); background: transparent;">Decline</button>
+                </div>
+            </div>
+
+            <!-- Job Request 2 -->
+            <div class="card glass">
+                <div
+                    style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+                    <h3 style="font-size: 1.1rem;">AC Installation</h3>
+                    <span style="font-weight: 700; color: var(--accent-blue);">Rs. 4000</span>
+                </div>
+                <p style="font-size: 0.95rem; color: var(--text-primary);">Need to install a new 1.5 ton split AC in the
+                    living room.</p>
+                <div class="job-meta">
+                    <span>📍 Blue Area, Islamabad</span>
+                    <span style="margin: 0 0.5rem;">•</span>
+                    <span>Posted 2 hours ago</span>
+                </div>
+                <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                    <button class="btn btn-secondary" style="flex: 1;">Accept</button>
+                    <button class="btn"
+                        style="flex: 1; border: 1px solid var(--border-color); background: transparent;">Decline</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ServiceHub. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
